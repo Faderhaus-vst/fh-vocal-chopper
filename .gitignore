@@ -1,0 +1,10 @@
+build/
+build-test/
+.vs/
+*.user
+*.log
+snapshots/
+PbVocalChopper.vst3.zip
+test-result.txt
+i18n-result.txt
+shots/
